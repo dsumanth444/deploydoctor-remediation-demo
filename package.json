@@ -1,0 +1,8 @@
+{
+  "name": "deploydoctor-remediation-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node settings.test.mjs"
+  }
+}
